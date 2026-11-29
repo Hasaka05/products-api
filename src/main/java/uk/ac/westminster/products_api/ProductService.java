@@ -34,6 +34,10 @@ public class ProductService {
     }
 
     public void deleteProduct(Long id) {
+
+        repository.findById(id)
+                .orElseThrow(() -> new ProductNotFoundException(id));
+
         repository.delete(id);
     }
 

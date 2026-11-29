@@ -1,8 +1,9 @@
-package com.example.shop.repository;
+package uk.ac.westminster.products_api;
 
 
+import com.example.shop.repository.ProductRepository;
 import org.springframework.stereotype.Repository;
-import uk.ac.westminster.products_api.Product;
+
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
